@@ -18,7 +18,7 @@ If you are a framework author depending on the Anyline SDK, add it to your `Pack
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", from: "56.7.0")
+    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", from: "57.0.0")
 ]
 ```
 
@@ -28,15 +28,9 @@ Full integration instructions, configuration reference and release notes are in 
 
 ## Requirements
 
-A valid Anyline license key is required. See [Getting Started](https://documentation.anyline.com/ios-sdk-component/latest/getting-started.html) for how to obtain and install one.
-
-## Note on Apple Silicon simulators
-
-The current binary ships `ios-arm64` (device) and `ios-x86_64-simulator` slices. On an Apple Silicon Mac, a default simulator build will not find a matching slice. Until a universal simulator slice is published, either run on a physical device or exclude `arm64` for the simulator SDK in your target's build settings:
-
-```
-EXCLUDED_ARCHS[sdk=iphonesimulator*] = arm64
-```
+- iOS 15.0 or later.
+- The iOS Simulator requires a Mac with Apple silicon. The binary ships an `ios-arm64` (device) and an `ios-arm64-simulator` slice; there is no x86_64 simulator slice.
+- A valid Anyline license key. See [Getting Started](https://documentation.anyline.com/ios-sdk-component/latest/getting-started.html) for how to obtain and install one.
 
 ## Get Help
 
