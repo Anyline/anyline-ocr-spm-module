@@ -8,6 +8,6 @@ let package = Package(
         .library(name: "AnylinePackage", targets: ["Anyline"]),
     ],
     targets: [
-        .binaryTarget(name: "Anyline", url: "https://mobile-sdk-ios.anyline.io/spm/Anyline.xcframework-spm-57.0.0.zip", checksum: "4267eac583285e2c69f219c0c7da0a62e59ca28f1c17af8eed9e558fa17feb35")
+        .binaryTarget(name: "Anyline", url: "https://mobile-sdk-ios.anyline.io/spm/Anyline.xcframework-spm-57.1.0.zip", checksum: "63765b3d1bd4f2a5ebfdd8c9eca55ded8519a3d05b2b982bc49c638fb5748a75")
     ]
 )
