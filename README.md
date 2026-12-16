@@ -18,7 +18,7 @@ If you are a framework author depending on the Anyline SDK, add it to your `Pack
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", from: "57.0.0")
+    .package(url: "https://github.com/Anyline/anyline-ocr-spm-module.git", from: "57.1.0")
 ]
 ```
 
